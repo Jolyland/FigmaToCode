@@ -16,7 +16,7 @@
     "copy-to-clipboard": "^4.0.2",
     "lucide-react": "^1.14.0",
     "motion": "^12.38.0",
-    "nanoid": "^5.1.11",
+    "nanoid": "^5.1.16",
     "plugin-ui": "workspace:*",
     "react": "^19.2.6",
     "react-dom": "^19.2.6",
@@ -32,16 +32,16 @@
     "@vitejs/plugin-react": "^6.0.1",
     "@vitejs/plugin-react-swc": "^4.3.0",
     "concurrently": "^9.2.1",
-    "esbuild": "^0.28.0",
+    "esbuild": "^0.28.1",
     "eslint-config-custom": "workspace:*",
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.2",
-    "postcss": "^8.5.14",
+    "postcss": "^8.5.23",
     "tailwindcss": "4.3.0",
     "tsconfig": "workspace:*",
     "types": "workspace:*",
     "typescript": "^6.0.3",
-    "vite": "^8.0.12",
+    "vite": "^8.0.16",
     "vite-plugin-singlefile": "^2.3.3"
   }
 }
